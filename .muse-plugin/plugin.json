@@ -27,10 +27,6 @@
         "path": "skills/executing-plans/SKILL.md"
       },
       {
-        "id": "finishing-a-development-branch",
-        "path": "skills/finishing-a-development-branch/SKILL.md"
-      },
-      {
         "id": "receiving-code-review",
         "path": "skills/receiving-code-review/SKILL.md"
       },
@@ -49,10 +45,6 @@
       {
         "id": "test-driven-development",
         "path": "skills/test-driven-development/SKILL.md"
-      },
-      {
-        "id": "using-git-worktrees",
-        "path": "skills/using-git-worktrees/SKILL.md"
       },
       {
         "id": "using-superpowers",

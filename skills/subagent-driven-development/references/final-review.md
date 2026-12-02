@@ -27,8 +27,8 @@ Adjudicate any residual findings as in the fix loop's breaker
 (references/fix-loop.md): park with rulings, or rule on the load-bearing
 ones and ledger what you decided. Only the four things that stop a running
 plan (top of SKILL.md) stop you here. There is no second fix wave —
-residual load-bearing findings surface to your human partner when
-finishing-a-development-branch presents the options.
+report residual load-bearing findings directly to your human partner in
+the final message.
 
 ### Finish
 
@@ -41,9 +41,14 @@ took on your human partner's behalf reach them — they read it and rework
 whatever you got wrong. A ruling that dies with the workspace was a decision
 made in secret.
 
-When the final whole-branch review is clean and its fixes are merged,
+When the final whole-branch review is clean and its fixes are committed,
 delete this plan's workspace (`rm -rf <workspace>`) — the git history is
 the record now. Sibling directories belong to other plans; leave them
 alone.
 
-Use superpowers:finishing-a-development-branch.
+Run the plan's final verification commands. Report completed tasks,
+verification commands and results, the final review outcome, rulings,
+parked findings, and any blockers or residual concerns.
+
+Do not automatically merge, create a pull request, delete branches, or clean
+up worktrees.
